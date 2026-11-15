@@ -1,15 +1,15 @@
 class UniChat < Formula
   desc "Personal chat notifier, TUI and poster"
   homepage "https://github.com/MikcleGrok/uni-chat"
-  version "1.4.86"
+  version "1.4.87"
   release_asset = "uni-chat-#{version}-darwin-arm64.tar.gz"
   artifact = ENV["HOMEBREW_UNI_CHAT_ARTIFACT"]
   if artifact
     url "file://#{artifact}"
     sha256 ENV.fetch("HOMEBREW_UNI_CHAT_ARTIFACT_SHA256")
   else
-    url "https://github.com/MikcleGrok/tools/releases/download/uni-chat-v1.4.86/uni-chat-1.4.86-darwin-arm64.tar.gz"
-    sha256 "fe53e054080c3d8fed1278d030c1cd0512b31ea690fd79f517d9d6ab94749820"
+    url "https://github.com/MikcleGrok/tools/releases/download/uni-chat-v1.4.87/uni-chat-1.4.87-darwin-arm64.tar.gz"
+    sha256 "e6add384ca306adffc2aab2a49a998d89a046b1765e1382559345578096d028d"
   end
   depends_on :macos
   depends_on "terminal-notifier"
