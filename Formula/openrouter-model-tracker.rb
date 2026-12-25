@@ -4,23 +4,23 @@ class OpenrouterModelTracker < Formula
   license "MIT"
   on_macos do
     on_arm do
-      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.23.0/openrouter-1.23.0-darwin-arm64.tar.gz"
-      sha256 "4701f66ca14ddac21844b33107e3640a75fb8c27b33fe52577b12f8b704b4c61"
+      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.25.0/openrouter-1.25.0-darwin-arm64.tar.gz"
+      sha256 "34eab98069b3bd7286b23d3a7a1dbf1e9afefc01ebd51572a72e42f78dc47309"
     end
     on_intel do
-      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.23.0/openrouter-1.23.0-darwin-amd64.tar.gz"
-      sha256 "2de3f86a178370e47322a7c6b42d393ee43a9b8bbba37801164cdc3a15d640f3"
+      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.25.0/openrouter-1.25.0-darwin-amd64.tar.gz"
+      sha256 "a152610f6fed6a59f372397d0d30893eb82ded3c21d75c0b3c7cfc6a1a99580b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.23.0/openrouter-1.23.0-linux-arm64.tar.gz"
-      sha256 "a97b7fdf459b65328ecf349ff3140918c87943f4f247b4cc5aa437b148caefa9"
+      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.25.0/openrouter-1.25.0-linux-arm64.tar.gz"
+      sha256 "43e61a6ec203d820f12d1ee4e8fb8c4a200181f801cc0967380794fa18341dfc"
     end
     on_intel do
-      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.23.0/openrouter-1.23.0-linux-amd64.tar.gz"
-      sha256 "8264f9f60e0d097aab5d745a5b17ded31292a326c311d53ae5058c755d9cd05f"
+      url "https://github.com/MikcleGrok/openrouter-model-tracker/releases/download/v1.25.0/openrouter-1.25.0-linux-amd64.tar.gz"
+      sha256 "ea0e0bc94193a3849cb85ff38ccdb8372354a519da402a10baf6d66b59fc0fe1"
     end
   end
 
